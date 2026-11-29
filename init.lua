@@ -198,7 +198,7 @@ require("lazy").setup({
             cpp = { "clang-format" },
             python = { "ruff_format", "ruff_organize_imports" },
         },
-        format_on_save = { timeout_ms = 500, lsp_format = "fallback" },
+        format_on_save = { timeout_ms = 2000, lsp_format = "fallback" },
     }},
     { "windwp/nvim-autopairs", opts = {} },
 }, { checker = { enabled = false } })
